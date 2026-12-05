@@ -1,28 +1,23 @@
 ** Drc report for Tone Dial.kicad_pcb **
-** Created on 2026-10-24T23:18:35 **
-** Report includes: Errors, Warnings, Exclusions **
+** Created on 2026-12-05T20:49:53 **
+** Report includes: Errors, Warnings **
 
 ** Found 5 DRC violations **
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(155.8100 mm, 47.1000 mm): PCB text '+3.3V' on F.Silkscreen
-    @(154.9000 mm, 46.6000 mm): PCB text '3 NC' on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(152.7000 mm, 53.2000 mm): PCB text 'GPIO16' on F.Silkscreen
-    @(157.6000 mm, 53.4200 mm): PCB text 'A GPIO09' on F.Silkscreen
-[silk_over_copper]: Silkscreen clipped by solder mask
+[lib_footprint_mismatch]: Footprint 'SW_Slide_SPDT_Straight_CK_OS102011MS2Q' does not match copy in library 'Button_Switch_THT'
     Local override; warning
-    @(122.2000 mm, 67.6200 mm): PCB text 'GPIO08' on F.Silkscreen
-    @(126.0000 mm, 68.0000 mm): PTH pad 1 [+3.3V] of R3
-[silk_over_copper]: Silkscreen clipped by solder mask
+    @(146.9200 mm, 44.5000 mm): Footprint SW_PWR1
+[lib_footprint_mismatch]: Footprint 'PinSocket_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
     Local override; warning
-    @(143.1100 mm, 47.1000 mm): PCB text 'GPIO14' on F.Silkscreen
-    @(143.1100 mm, 50.0000 mm): PTH pad 3 [/GPIO14] of J2
-[silk_over_copper]: Silkscreen clipped by solder mask
+    @(121.0000 mm, 60.0000 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
     Local override; warning
-    @(145.0000 mm, 47.1000 mm): PCB text 'GPIO13' on F.Silkscreen
-    @(144.8200 mm, 44.5000 mm): PTH pad [<no net>] of SW_PWR1
+    @(126.0000 mm, 58.0000 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'PinSocket_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
+    Local override; warning
+    @(138.0300 mm, 50.0000 mm): Footprint J2
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(126.0000 mm, 68.0000 mm): Footprint R3
 
 ** Found 0 unconnected pads **
 
@@ -34,6 +29,5 @@
     - Tuning profile track geometries
     - Footprint doesn't match symbol's footprint filters
     - Footprint component type doesn't match footprint pads
-    - Footprint doesn't match copy in library
 
 ** End of Report **

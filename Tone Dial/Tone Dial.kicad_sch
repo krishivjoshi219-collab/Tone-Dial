@@ -7017,7 +7017,7 @@
 				)
 			)
 		)
-		(property "Value" "Kailh_Choc_V1"
+		(property "Value" "Kailh_MX_Red"
 			(at 157.48 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7511,7 +7511,7 @@
 				)
 			)
 		)
-		(property "Value" "Speaker_40mm_4R_3W"
+		(property "Value" "Speaker_30mm_8R_0.5W"
 			(at 48.895 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8894,7 +8894,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA6043_Single_Slide"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA4543_Single_Slide"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -9011,7 +9011,7 @@
 				)
 			)
 		)
-		(property "Value" "Kailh_Choc_V1"
+		(property "Value" "Kailh_MX_Red"
 			(at 101.6 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9411,7 +9411,7 @@
 				)
 			)
 		)
-		(property "Value" "Kailh_Choc_V1"
+		(property "Value" "Kailh_MX_Red"
 			(at 138.43 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10085,7 +10085,7 @@
 				)
 			)
 		)
-		(property "Value" "Kailh_Choc_V1"
+		(property "Value" "Kailh_MX_Red"
 			(at 118.11 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
