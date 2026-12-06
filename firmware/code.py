@@ -161,7 +161,7 @@ enc_btn.direction = digitalio.Direction.INPUT
 enc_btn.pull = digitalio.Pull.UP
 last_enc_btn_state = enc_btn.value
 
-# 60mm Slide Potentiometer (ADC1)
+# 45mm Slide Potentiometer (ADC1)
 fader = analogio.AnalogIn(PIN_FADER_ADC)
 
 # USB-MIDI Setup
