@@ -6,6 +6,10 @@ This is my project for Hack Club Half Life (Week 3). It's inspired by the Tone D
 | :---: | :---: |
 | ![Tone Dial 3D Enclosure Exploded View](assets/onshape_enclosure_exploded.png) | ![Tone Dial PCB 3D Render](assets/kicad_pcb_3d_render.png) |
 
+| KiCad Schematic |
+| :---: |
+| ![Tone Dial Schematic](assets/kicad_schematic.png) |
+
 ## What it is
 
 Basically I wanted to make a desktop synth / MIDI controller / Brook desk toy on one proper 2-layer PCB instead of leaving a bunch of breakout boards wired together with jumpers. Most of the time went into figuring out the KiCad schematic, fixing DRC errors, hand-routing everything, labeling all the pins on the silkscreen, and modeling a 2-part case in Onshape.
