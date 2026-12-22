@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 2 | 21.63h | 5 |
+| Week 3 | Tier 2 | 23.3h | 5 |
 
 ## Contents
 
@@ -24,7 +24,7 @@
 
 ### 2026-10-22: hi hc !!! reviewer !!!
 
-**0.83h** _(2.5h logged, adjusted by a reviewer)_
+**2.5h**
 
 hi hc !!! reviewer !!!
 in this session i research about what i need to do and what's the project idea (bruh it more hard to finilaze a tools for a custom idea than doing the actual schemetic !!!!!!!) anyways this is a map or pin layout you can say that i created 
