@@ -1,6 +1,6 @@
 ** Drc report for Tone Dial.kicad_pcb **
-** Created on 2026-12-05T20:49:53 **
-** Report includes: Errors, Warnings **
+** Created on 2026-12-19T15:06:00 **
+** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 5 DRC violations **
 [lib_footprint_mismatch]: Footprint 'SW_Slide_SPDT_Straight_CK_OS102011MS2Q' does not match copy in library 'Button_Switch_THT'

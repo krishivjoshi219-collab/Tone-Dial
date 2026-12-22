@@ -44,9 +44,11 @@ I also put pin labels (`GND`, `+3.3V`, `+5V`, `GPIOxx`, `SDA`, `SCL`, `SPK+`, `S
 
 I exported the PCB from KiCad as `Tone Dial/Tone Dial.step`, imported it into Onshape, and made a tilted base tray and top faceplate around it with cutouts for the round display, speaker grill, switches, encoder, slider, and USB-C port. Doing this on an old 2012 2nd-gen Core i5 PC with no GPU made Onshape lag and freeze constantly, so I kept the enclosure design simple and focused on getting the PCB fitment right.
 
+The PCB now includes **4× M2.5 non-plated mounting holes** (`H1`–`H4`, 2.7 mm drill), and `Base Tray` includes **4 matching standoffs** (2.2 mm pilot holes for self-tapping M2.5 screws, 5.2 mm OD, 2.2 mm tall — clip THT solder leads flush underneath). The top faceplate attaches via **friction-fit / small dab of adhesive** onto the base tray rim, and `CAD/Tone Dial.step` is now exported as the **full assembled model** (`Base Tray` + `PCB` + `Top` stacked in their real-life positions).
+
 The CAD files in `CAD/` are:
-- `Tone Dial.step` (full 3D CAD assembly exported from Onshape)
-- `Tone Dial - Base Tray.stl` (bottom tray)
+- `Tone Dial.step` (full assembled 3D CAD model exported from Onshape)
+- `Tone Dial - Base Tray.stl` (bottom tray with 4× M2.5 PCB mounting standoffs)
 - `Tone Dial - Top.stl` (top faceplate)
 
 Onshape link: https://cad.onshape.com/documents/b2faf6ddaed43afc5f23715c/w/a55dc42bd27790c65e64b376/e/ee16a28059401b4fbaad3de5
