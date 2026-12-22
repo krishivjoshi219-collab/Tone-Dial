@@ -2,13 +2,13 @@
 
 This is my project for Hack Club Half Life (Week 3). It's inspired by the Tone Dial from Skypiea and Soul King Brook from One Piece, and it's my 2nd custom hand-routed PCB.
 
-| Onshape Enclosure (Exploded View) | KiCad PCB 3D View |
+| Onshape Enclosure (Assembled) | Base Tray with 4× M2.5 Standoffs |
 | :---: | :---: |
-| ![Tone Dial 3D Enclosure Exploded View](assets/onshape_enclosure_exploded.png) | ![Tone Dial PCB 3D Render](assets/kicad_pcb_3d_render.png) |
+| ![Tone Dial 3D Enclosure Assembled](assets/onshape_assembly.png) | ![Tone Dial Base Tray Standoffs](assets/onshape_base_tray_standoffs.png) |
 
-| KiCad Schematic |
-| :---: |
-| ![Tone Dial Schematic](assets/kicad_schematic.png) |
+| KiCad PCB 3D View | KiCad Schematic |
+| :---: | :---: |
+| ![Tone Dial PCB 3D Render](assets/kicad_pcb_3d_render.png) | ![Tone Dial Schematic](assets/kicad_schematic.png) |
 
 ## What it is
 
